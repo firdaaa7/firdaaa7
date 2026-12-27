@@ -32,7 +32,7 @@
     <td width="60%" valign="middle">
       <h3><code>$ whoami</code></h3>
       <p>
-        I am <strong>Firdausy Ilmi Febiyanti</strong>, an Informatics student with a strong interest in <strong>Web Development</strong> and <strong>Cybersecurity</strong>. I enjoy building clean, reliable web applications while exploring how systems and networks operate under the hood—continuously learning new tools, fundamentals, and security concepts along the way.
+        I am <strong>Firdausy Ilmi Febiyanti</strong>, an Informatics student with a strong interest in <strong>Web Development</strong> and <strong>Cybersecurity</strong>. I enjoy building clean, reliable web applications while exploring how systems and networks operate under the hood continuously learning new tools, fundamentals, and security concepts along the way.
       </p>
       <p align="center">
         <img src="assets/profile-terminal.gif" alt="Animated ASCII Profile Config" width="490">
